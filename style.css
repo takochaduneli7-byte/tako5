@@ -1,6 +1,33 @@
 *
 {
-    margin: 0;
-    padding: 0;
-    border-box-sizing: border-box;
-}
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    header
+    {
+       background-color:#0A22F4 ;
+    }
+    section
+   {
+       display: flex;
+       justify-content: flex-end;
+       gap: 30px;
+       padding-top: 40px;
+   }
+    button
+   {
+       padding: 19px 45px;
+       border: none;
+       background-color: #FFFFFF;
+       color: black;
+       cursor: pointer;
+       font-size: 20px;
+       margin-right: 205px;
+       margin-bottom: 20px;
+    }
+   section a
+    {
+        color: white;
+        text-decoration: none;
+    }
