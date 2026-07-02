@@ -26,8 +26,56 @@
        margin-right: 205px;
        margin-bottom: 20px;
     }
-   section a
+    section a
     {
         color: white;
         text-decoration: none;
+        font-size: 16px;
+    }
+    h1
+    {
+        padding-top: 140px;
+        padding-left: 80px;
+        padding-bottom: 70px;
+    }
+    .service-container 
+    {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-left: 80px;
+    }
+    .services
+    {
+    padding: 80px 10%;
+    text-align: center;
+    }
+    
+    .services h2 
+    {
+    margin-bottom: 50px;
+    color: #1f3b57;
+    }
+    
+   .icon 
+   {
+    width: 80px;
+    height: 80px;
+    background: #F9F9F9;
+    margin-bottom: 20px;
+   }
+   .icon.active 
+   {
+    background:#0A22F4;
+   }
+   .service h3 
+   {
+    margin-bottom: 10px;
+    color: #1f3b57;
+   }
+   .service p
+    {
+    font-size: 14px;
+    color: #2f4f6f;
+    line-height: 1.5;
     }
